@@ -1,0 +1,3 @@
+from knowledge.es_client import es_client
+from knowledge.knowledge_base import knowledge_base
+from knowledge.embedding_service import EmbeddingService, embedding_service
